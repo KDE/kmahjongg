@@ -49,6 +49,7 @@
   <name xml:lang="tr">K Mahjongg</name>
   <name xml:lang="ug">K شاڭخەي ماجاڭ قارتى</name>
   <name xml:lang="uk">KMahjongg</name>
+  <name xml:lang="uz">KMahjongg</name>
   <name xml:lang="zh-CN">KMahjongg</name>
   <name xml:lang="zh-TW">KMahjongg</name>
   <summary>Mahjong Solitaire</summary>
@@ -91,6 +92,7 @@
   <summary xml:lang="tr">Mahjongg Solitaire</summary>
   <summary xml:lang="ug">ماجاڭ قارتى</summary>
   <summary xml:lang="uk">Пасьянс «Маджонґ»</summary>
+  <summary xml:lang="uz">Mahjong pasyansi</summary>
   <summary xml:lang="zh-CN">麻将棋牌</summary>
   <summary xml:lang="zh-TW">麻將遊戲</summary>
   <description>
@@ -134,6 +136,7 @@
     <p xml:lang="sv">Mahjongg är ett roligt brädspel som är skapat baserat på det berömda orientaliska spelet Mahjong (från kinesiskans 麻將).</p>
     <p xml:lang="tr">K Mahjongg, Mahjong’un ünlü doğu oyunu (Çin’den 麻將) sonrasında oluşturulmuş eğlenceli bir masa oyunudur.</p>
     <p xml:lang="uk">KMahjongg — це захоплива гра на дошці, створена на основі відомої східної гри у маджонґ (китайською 麻將).</p>
+    <p xml:lang="uz">KMahjongg — maşhur şarqona Mahjong öyini (xitoyça 麻將 dan) asosida yaratilgan qiziqarli stol öyinidir.</p>
     <p xml:lang="zh-CN">KMahjongg 是一个来源于东方游戏“麻将”的有趣棋牌游戏。</p>
     <p xml:lang="zh-TW">KMahjongg 是中國麻將變化出來的一種遊戲。</p>
   </description>
@@ -186,6 +189,7 @@
       <caption xml:lang="tr">K Mahjongg oynarken</caption>
       <caption xml:lang="ug">K شاڭخەي ماجاڭ قارتى ئويناۋاتىدۇ</caption>
       <caption xml:lang="uk">Гра KMahjongg</caption>
+      <caption xml:lang="uz">KMahjongg öynaş</caption>
       <caption xml:lang="zh-CN">正在进行麻将游戏</caption>
       <caption xml:lang="zh-TW">KMahjongg 遊玩畫面</caption>
       <image>https://cdn.kde.org/screenshots/kmahjongg/kmahjongg.png</image>
