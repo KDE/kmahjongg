@@ -39,7 +39,6 @@ option(BUILD_DOC "Whether to build the documentation" ON)
 find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS
     Core
     Gui
-    Svg
 )
 
 find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
@@ -48,7 +47,6 @@ find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
     Crash
     DBusAddons
     I18n
-    NewStuff
     XmlGui
 )
 
