@@ -4,13 +4,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2009.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmahjongg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2024-10-10 17:03+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -88,19 +89,19 @@ msgstr "Pārbīdīt pa kreisi"
 #, kde-format
 msgctxt "@action"
 msgid "Shift Up"
-msgstr "Pārbīdīt pa labi"
+msgstr "Pārbīdīt augšup"
 
 #: src/editor.cpp:195
 #, kde-format
 msgctxt "@action"
 msgid "Shift Down"
-msgstr "Pārbīdīt augšup"
+msgstr "Pārbīdīt lejup"
 
 #: src/editor.cpp:201
 #, kde-format
 msgctxt "@action"
 msgid "Shift Right"
-msgstr "Pārbīdīt lejup"
+msgstr "Pārbīdīt pa labi"
 
 #: src/editor.cpp:283
 #, kde-format
@@ -121,7 +122,7 @@ msgstr "Laukuma izkārtojums (*.layout);;Visas datnes (*)"
 #: src/editor.cpp:324
 #, kde-format
 msgid "You can only save with a even number of tiles."
-msgstr "Saglabāšanu varat veikt tikai ar pāra kauliņu skaitu"
+msgstr "Saglabāt var tikai tad, ja kauliņu skaits ir pāra skaitlis."
 
 #: src/editor.cpp:330
 #, kde-format
@@ -166,7 +167,7 @@ msgstr "Priekšskatījums"
 #: src/gametype.ui:90
 #, kde-format
 msgid "Layout Details"
-msgstr "Izkārtojuma detaļas"
+msgstr "Sīkāka informācija par izkārtojumu"
 
 #. i18n: ectx: property (text), widget (QLabel, labelAuthor)
 #: src/gametype.ui:96
@@ -199,7 +200,7 @@ msgstr "Atsaukšana sekmīgi pabeigta."
 #: src/gameview.cpp:162
 #, kde-format
 msgid "What do you want to undo? You have done nothing!"
-msgstr "Ko vēlaties atsaukt? Jūs vēl neko neesat izdarījis!"
+msgstr "Ko vēlaties atsaukt? Jūs vēl neko neesat izdarījuši!"
 
 #: src/gameview.cpp:196 src/kmahjongg.cpp:476
 #, kde-format
@@ -288,7 +289,7 @@ msgstr "Spēles numurs:"
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/kmahjongg.cpp:268
 #, kde-format
@@ -380,7 +381,7 @@ msgstr "Vai vēlaties saglabāt šo partiju?"
 #: src/kmahjongg.kcfg:9
 #, kde-format
 msgid "The tile-set to use."
-msgstr "Izmantojamais izkārtojums."
+msgstr "Izmantojamais kauliņu komplekts."
 
 #. i18n: ectx: label, entry (Background), group (General)
 #: src/kmahjongg.kcfg:12
@@ -404,7 +405,7 @@ msgstr "Noņemtos kauliņus rādīt laukumā."
 #: src/kmahjongg.kcfg:25
 #, kde-format
 msgid "Whether a random layout is chosen on startup."
-msgstr "Ieslēdzot partiju, izvēlēties nejaušu izkārtojumu."
+msgstr "Palaižot spēli, izvēlēties nejaušu izkārtojumu."
 
 #. i18n: ectx: label, entry (SolvableGames), group (General)
 #: src/kmahjongg.kcfg:29
@@ -428,7 +429,7 @@ msgstr "&Spēle"
 #: src/kmahjonggui.rc:14
 #, kde-format
 msgid "&Move"
-msgstr "&Pārvietot"
+msgstr "&Gājiens"
 
 #. i18n: ectx: Menu (view)
 #: src/kmahjonggui.rc:17
@@ -450,7 +451,7 @@ msgstr "KMahjongg"
 #: src/main.cpp:29
 #, kde-format
 msgid "Mahjongg Solitaire by KDE"
-msgstr "KDE „Mahjongg“ galda spēle"
+msgstr "KDE „Mahjongg“ pasjanss"
 
 #: src/main.cpp:31
 #, kde-format
@@ -515,7 +516,7 @@ msgid ""
 "based on algorithm by Michael Meeks in GNOME mahjongg"
 msgstr ""
 "Atrisināmu spēļu ģenerēšana\n"
-"pamatā ir Michael Meeks izstrādātais GNOME „mahjing“ algoritms"
+"pamatā ir Michael Meeks izstrādātais GNOME „mahjongg“ algoritms"
 
 #: src/main.cpp:39
 #, kde-format
@@ -535,7 +536,7 @@ msgstr "Richard Lohman"
 #: src/main.cpp:40
 #, kde-format
 msgid "Tile set contributor and current web page maintainer"
-msgstr "Kauliņu izkārtojumi un mājaslapas uzturēšana"
+msgstr "Kauliņu komplekti un pašreizējā mājaslapas uzturēšana"
 
 #: src/main.cpp:41
 #, kde-format
@@ -545,7 +546,7 @@ msgstr "Osvaldo Stark"
 #: src/main.cpp:41
 #, kde-format
 msgid "Tile set contributor and original web page maintainer"
-msgstr "Kauliņu izkārtojumi un sākotnējā mājaslapas uzturēšana"
+msgstr "Kauliņu komplekti un sākotnējā mājaslapas uzturēšana"
 
 #: src/main.cpp:42
 #, kde-format
@@ -561,7 +562,7 @@ msgstr "Koda sakopšana"
 #: src/settings.ui:16
 #, kde-format
 msgid "Blink matching tiles when first one is selected"
-msgstr "Likt saderīgiem kauliņiem mirgot, kad ir izvēlēts pirmais."
+msgstr "Likt saderīgiem kauliņiem mirgot, kad ir izvēlēts pirmais"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SolvableGames)
 #: src/settings.ui:23
